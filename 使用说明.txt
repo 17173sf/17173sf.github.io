@@ -1,0 +1,52 @@
+﻿【17173传奇站 · 使用说明】
+
+一、这套程序是什么
+纯静态 HTML 传奇资讯站，共 29 个网页 + 3 个资源文件，所有文件与 index.html 平铺在同一层目录，不需要数据库、不需要 PHP，上传即可访问。
+核心词：新开传奇网站　域名：https://17173sf.github.io
+
+二、文件清单
+index.html      首页（TDK、开区表、频道入口、最新文章、FAQ）
+kaifu.html      今日开区表（12 组示例数据，请按天替换）
+gonglue.html    传奇攻略频道（4 篇）
+banben.html     版本库频道（4 篇）
+pingce.html     版本评测频道（4 篇）
+jishu.html      开服技术频道（4 篇）
+xinde.html      玩家心得频道（4 篇）
+art-01 ~ art-20.html   20 篇文章详情页，全部可独立打开
+about.html      关于我们 / 联系方式 / 友链 / 免责声明
+404.html        404 页面
+style.css       全站样式（单文件，勿改名）
+app.js          导航、滚动动效、回到顶部
+favicon.svg     站点图标
+robots.txt      爬虫规则（已放行百度、360）
+sitemap.xml     全站地图（28 条 URL，改完请同步更新）
+.nojekyll       关闭 GitHub Pages 的 Jekyll 处理（隐藏文件，务必保留）
+
+三、部署到 GitHub Pages（小白版）
+1. 登录 GitHub，新建仓库，仓库名必须是 17173sf.github.io（要和你的域名完全一致）。
+2. 进入仓库 → Add file → Upload files，把本压缩包解压后的全部文件（包括 .nojekyll）一起拖进去 → Commit。
+3. 仓库 Settings → Pages → Source 选 Deploy from a branch，Branch 选 main，目录选 /(root) → Save。
+4. 等 1~3 分钟，访问 https://17173sf.github.io 即可看到首页。
+5. 如果打开是 404：检查 index.html 是否在仓库根目录（不是套了一层文件夹），以及 Pages 是否已显示 “Your site is live”。
+
+四、提交给百度和360（收录关键）
+1. 百度搜索资源平台 ziyuan.baidu.com → 添加站点 → 验证所有权（推荐 CNAME 或 HTML 标签验证）→ 资源提交 → 普通收录 → 提交 sitemap：https://17173sf.github.io/sitemap.xml
+2. 360 站长平台 zhanzhang.so.com → 添加站点 → 验证 → 提交 sitemap 同上。
+3. 提交后每天保持更新（改开区表、加文章），比一次性提交几百条链接更有效。
+4. 不建议刷外链、不建议复制粘贴别站文章，会被判定低质。
+
+五、日常维护怎么做
+1. 换开区表：打开 kaifu.html 和 index.html，搜索 “09:00” 找到表格行，替换版本名称、类型、线路、标签、说明即可；时间列格式保持一致。
+2. 加文章：复制任意一个 art-xx.html，改文件名（如 art-21.html），用记事本/VS Code 打开，改 <title>、description、keywords、<h1>、正文段落、canonical 里的文件名；再把新链接加到对应频道页（如 gonglue.html）和 sitemap.xml 里。
+3. 改标题/描述：直接在每个 HTML 的 <head> 里改 title、keywords、description 三行，注意标题里保留 “新开传奇网站” 这个核心词。
+4. 改联系方式：全站搜索 768650807 替换即可。
+5. 改友链：全站搜索 haosfw.github.io 附近的 <li> 整行替换。
+
+六、几点提醒
+1. GitHub Pages 不支持伪静态，所以本站全部用 .html 真实静态页，这对收录反而最友好，不需要伪静态规则。
+2. 不要把所有文件塞进子文件夹，本站所有相对链接都是同级引用，移动文件会导致样式和链接失效。
+3. 备案号 豫ICP备2024046820号 已放在页脚；如后续更换服务器/主体，请同步更新备案信息。
+4. 开区表为示例数据，正式运营前请替换为真实开区信息，避免误导用户。
+5. 本站为资讯导航，不存储任何游戏程序与资源。
+
+站长 QQ：768650807
